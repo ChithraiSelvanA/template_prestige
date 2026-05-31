@@ -1,0 +1,58 @@
+/* Prestige Template — CSS Variables */
+:root {
+    --prestige-navy: #1B3C8A;
+    --prestige-gold: #C9A84C;
+    --prestige-cream: #FAF8F4;
+    --prestige-maroon: #7B1F2B;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Prestige font defaults */
+.prestige-template-wrapper {
+    font-family: 'Inter', sans-serif;
+    color: #1A1A2E;
+    background-color: #FAF8F4; /* Soft cream base */
+}
+
+.prestige-template-wrapper h1,
+.prestige-template-wrapper h2,
+.prestige-template-wrapper h3,
+.prestige-template-wrapper h4 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Marquee Scrolling Text */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-33.3333%); }
+}
+.animate-marquee {
+  display: inline-block;
+  animation: marquee 30s linear infinite;
+  padding-left: 100%;
+}
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Custom fade transitions for simple view states */
+.fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounceShort {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+.animate-bounce-short {
+  animation: bounceShort 2s infinite;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Prestige School Website Template",
+  "description": "A refined, professional, and prestigious school web application template targeted at regional Indian schools (CBSE/Matriculation) with fully functional CBSE disclosures, admissions enquiry integration, academic showcases, and a dark navy/gold aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
